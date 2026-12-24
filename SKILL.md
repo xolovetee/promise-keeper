@@ -5,7 +5,7 @@ description: Reads the week's calls and messages, lists everything the person sa
 
 # Promise Keeper
 
-A Claude skill by [xolovetee](https://xolovetee.com).
+A Claude skill by [xolovetee](https://xolovetee.com/?utm_source=github&utm_medium=readme&utm_campaign=promise-keeper).
 
 People remember what you said you'd do. This keeps the list so nothing slips.
 
